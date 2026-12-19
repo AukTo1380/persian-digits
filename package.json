@@ -1,12 +1,38 @@
 {
-  "name": "persian-digits",
+  "name": "dari-digits",
   "version": "1.0.0",
   "description": "Convert digits between English, Persian/Dari and Arabic-Indic, and add thousand separators. Zero dependencies.",
   "type": "module",
   "main": "index.js",
   "exports": "./index.js",
-  "scripts": { "test": "node --test" },
-  "keywords": ["persian", "dari", "farsi", "digits", "numbers", "rtl", "afghanistan"],
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "persian",
+    "dari",
+    "farsi",
+    "digits",
+    "numbers",
+    "rtl",
+    "afghanistan"
+  ],
   "license": "MIT",
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Hussain (https://github.com/AukTo1380)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AukTo1380/persian-digits.git"
+  },
+  "homepage": "https://github.com/AukTo1380/persian-digits#readme",
+  "bugs": {
+    "url": "https://github.com/AukTo1380/persian-digits/issues"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ]
 }

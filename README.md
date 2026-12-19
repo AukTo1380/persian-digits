@@ -1,4 +1,4 @@
-# persian-digits
+# dari-digits
 
 Small, zero-dependency helpers for Persian/Dari numbers. Works in Node 18+ and modern browsers (ES modules).
 
@@ -11,12 +11,12 @@ Small, zero-dependency helpers for Persian/Dari numbers. Works in Node 18+ and m
 
 ## Install
 ```bash
-npm install github:AukTo1380/persian-digits
+npm install dari-digits
 ```
 
 ## Use
 ```js
-import { toFa, toEn, addSeparators } from 'persian-digits';
+import { toFa, toEn, addSeparators } from 'dari-digits';
 
 toFa('1405/09/28');        // '۱۴۰۵/۰۹/۲۸'
 toEn('۱۲۳۴');              // '1234'
