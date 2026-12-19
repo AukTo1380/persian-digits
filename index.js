@@ -15,11 +15,11 @@ export function toEn(value) {
     .replace(/[٠-٩]/g, (d) => String(AR.indexOf(d)));
 }
 
-/** Add thousand separators to an integer or decimal string. Digits are kept as they are. */
+/** Add thousand separators to an integer or decimal string. Any digit style is accepted; the result uses English digits. Other input is returned unchanged. */
 export function addSeparators(value, sep = ',') {
   const s = toEn(value).trim();
   const m = /^(-?)(\d+)(\.\d+)?$/.exec(s);
   if (!m) return String(value);
   const [, sign, int, frac = ''] = m;
-  return sign + int.replace(/\B(?=(\d{3})+(?!\d))/g, sep) + frac;
+  return sign + int.replace(/\B(?=(\d{3})+(?!\d))/g, () => sep) + frac;
 }
