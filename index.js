@@ -15,6 +15,13 @@ export function toEn(value) {
     .replace(/[٠-٩]/g, (d) => String(AR.indexOf(d)));
 }
 
+/** English or Persian/Dari digits -> Arabic-Indic digits. */
+export function toAr(value) {
+  return String(value)
+    .replace(/[0-9]/g, (d) => AR[d])
+    .replace(/[۰-۹]/g, (d) => AR[FA.indexOf(d)]);
+}
+
 /** Add thousand separators to an integer or decimal string. Any digit style is accepted; the result uses English digits. Other input is returned unchanged. */
 export function addSeparators(value, sep = ',') {
   const s = toEn(value).trim();
