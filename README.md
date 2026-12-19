@@ -34,5 +34,9 @@ addSeparators('1234567');  // '1,234,567'
 npm test
 ```
 
+## Contributing
+
+Help is welcome, also in Dari or Persian. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## License
 MIT
