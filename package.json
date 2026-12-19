@@ -1,0 +1,12 @@
+{
+  "name": "persian-digits",
+  "version": "1.0.0",
+  "description": "Convert digits between English, Persian/Dari and Arabic-Indic, and add thousand separators. Zero dependencies.",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["persian", "dari", "farsi", "digits", "numbers", "rtl", "afghanistan"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
