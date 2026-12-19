@@ -19,3 +19,7 @@ test('addSeparators', () => {
   assert.equal(addSeparators('999'), '999');
   assert.equal(addSeparators('abc'), 'abc');
 });
+test('addSeparators treats the separator as plain text', () => {
+  assert.equal(addSeparators('1234567', '$&'), '1$&234$&567');
+  assert.equal(addSeparators('1234567', '٬'), '1٬234٬567');
+});
